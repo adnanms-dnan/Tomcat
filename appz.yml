@@ -8,7 +8,7 @@ build:
     env: DEV
     build_file: none
     output_files: output/*.zip
-    image_template: tomcat9-9.0
+    image_template: tomcat9
 
 deploy:
     context: adnanms-dnan/DEV
