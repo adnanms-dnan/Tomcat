@@ -1,35 +1,22 @@
-app:
-    name: Vault
-    code: VAULT
-    notify: appz@ecloudcontrol.com
+ app:
+    name: Tomcat
+    code: TOMCAT
+    notify: your-email@ecloudcontrol.com
 
 build:
-    version: 0.4
+    version: 9.0
     env: DEV
     build_file: none
     output_files: output/*.zip
-    image_template: vault-1.2
+    image_template: tomcat9-9.0
 
 deploy:
     context: alpha/DEV
-    type: statefulset
+    type: deployment
     ingress: none
     replicas: 1
     port:
-    - 8200
-    - 80
-
-volumes:
-  - claim: vault-home
-    mount: /appz/home
-    name: home
-    size: 5Gi
-  - claim: vault-data
-    mount: /appz/data
-    name: data
-    size: 5Gi
+    - 8080
 
 properties:
-    revision: 27
-    ENABLE_AUTO_PASSWORD: True
-    
+    revision: 1
