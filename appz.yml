@@ -11,7 +11,7 @@ build:
     image_template: tomcat9-9.0
 
 deploy:
-    context: alpha/DEV
+    context: adnanms-dnan/DEV
     type: deployment
     ingress: none
     replicas: 1
