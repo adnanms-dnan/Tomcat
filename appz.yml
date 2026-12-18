@@ -1,7 +1,7 @@
- app:
+app:
     name: Tomcat
     code: TOMCAT
-    notify: your-email@ecloudcontrol.com
+    notify: adnanms@ecloudcontrol.com
 
 build:
     version: 9.0
